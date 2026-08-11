@@ -1,0 +1,9 @@
+# The Copilot agent's website knowledge rides Bing's public index, so bingbot
+# must be allowed. Other crawlers are disallowed to reduce ordinary-search
+# discoverability. This is obscurity, NOT access control: the site is public,
+# and the content policy assumes every page is fully public regardless.
+User-agent: bingbot
+Allow: /
+
+User-agent: *
+Disallow: /
